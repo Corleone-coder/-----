@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">简单通讯录</string>
+    <string name="section_input">新增联系人</string>
+    <string name="section_list">联系人列表</string>
+    <string name="hint_name">姓名（必填）</string>
+    <string name="hint_phone">电话号码（必填）</string>
+    <string name="hint_email">邮箱（选填）</string>
+    <string name="hint_hobbies">爱好（选填）</string>
+    <string name="btn_save">保存联系人</string>
+    <string name="empty_list">暂无联系人，请先在上方录入</string>
+    <string name="name_required">姓名不能为空</string>
+    <string name="phone_required">电话号码不能为空</string>
+    <string name="save_success">保存成功</string>
+    <string name="save_failed">保存失败，请重试</string>
+    <string name="db_error">数据库异常：%1$s</string>
+    <string name="delete_title">删除联系人</string>
+    <string name="delete_message">确定要删除「%1$s」吗？</string>
+    <string name="delete_confirm">确定</string>
+    <string name="delete_cancel">取消</string>
+    <string name="delete_success">删除成功</string>
+    <string name="delete_failed">删除失败或联系人已不存在</string>
+    <string name="select_first">请先选择要删除的联系人</string>
+    <string name="label_email">邮箱：%1$s</string>
+    <string name="label_hobbies">爱好：%1$s</string>
+    <string name="btn_delete">删除</string>
+</resources>
